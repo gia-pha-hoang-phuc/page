@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Không tìm thấy trang</title>
+<script>
+const id = /\/p\/([0-9a-f]{12})/.exec(location.pathname);
+location.replace('/page/' + (id ? '#/p/' + id[1] : ''));
+</script>
+</head>
+<body><p><a href="https://gia-pha-hoang-phuc.github.io/page/">Mở cây gia phả</a></p></body>
+</html>
